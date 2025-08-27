@@ -1,0 +1,117 @@
+﻿1. Employees
+(Çalışanlar)
+Tablo çalışan bilgilerini tutar.
+
+Field	Type
+employee_id (PK)	INT
+first_name	VARCHAR
+last_name	VARCHAR
+email	VARCHAR
+phone	VARCHAR
+position	VARCHAR
+role_description	TEXT
+
+
+
+
+2. Customers
+(Müşteriler)
+Müşteri bilgilerini tutar.
+
+Field	Type
+customer_id (PK)	INT
+first_name	VARCHAR
+last_name	VARCHAR
+phone	VARCHAR
+email	VARCHAR
+gender	CHAR(1)
+image_url	VARCHAR
+
+
+
+
+3. Bookings
+(Rezervasyonlar)
+Müşteri tarafından yapılan rezervasyonları tutar.
+
+Field	Type
+booking_id (PK)	INT
+customer_id (FK)	INT
+employee_id (FK)	INT
+booking_date	DATETIME
+total_price	DECIMAL
+discounted_price	DECIMAL
+
+
+
+
+4. Booking_Services
+(Rezervasyon Hizmetleri)
+Her rezervasyonla ilgili kullanılan hizmetlerin detaylarını tutar.
+
+Field	Type
+booking_service_id (PK)	INT
+booking_id (FK)	INT
+service_id (FK)	INT
+total_price	DECIMAL
+discounted_price	DECIMAL
+
+
+
+
+5. Booking_Products
+(Rezervasyon Ürünleri)
+Her rezervasyonla ilgili satın alınan ürünlerin detaylarını tutar.
+
+Field	Type
+booking_product_id (PK)	INT
+booking_id (FK)	INT
+product_id (FK)	INT
+quantity	INT
+total_price	DECIMAL
+discounted_price	DECIMAL
+
+
+
+
+6. Services
+(Hizmetler)
+Sistemde sunulan hizmetlerin bilgilerini tutar.
+
+Field	Type
+service_id (PK)	INT
+name	VARCHAR
+description	TEXT
+service_time	DECIMAL
+price	DECIMAL
+
+
+
+
+7. Products
+(Ürünler)
+Sistemdeki ürünlerin bilgilerini tutar.
+
+Field	Type
+product_id (PK)	INT
+product_name	VARCHAR
+product_description	TEXT
+price	DECIMAL
+stock_quantity	INT
+
+
+
+
+8. Purchased_Products
+(Satın Alınan Ürünler)
+Müşterinin satın aldığı ürünlerin detayları.
+
+Field	Type
+purchased_product_id (PK)	INT
+product_id (FK)	INT
+customer_name	VARCHAR
+customer_phone	 VARCHAR
+quantity	INT
+purchased_date	DATETIME
+total_price	DECIMAL
+discounted_price	DECIMAL

@@ -1,0 +1,55 @@
+# Visual Studio temporary files, build results, user-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Build folders
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+.vs/
+
+# Log files
+*.log
+
+# NuGet Packages
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# ASP.NET Core wwwroot (eğer statik dosya otomatik oluşturuluyorsa)
+# wwwroot/
+
+# Visual Studio Code settings (projeye dahil etmek istemiyorsan)
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Others
+*.dbmdl
+*.dbproj.schemaview
+*.publishsettings
+node_modules/
+
+# Test results
+TestResults/
+*.TestResults/
+
+# Rider IDE
+.idea/
+
+# Resharper
+*.DotSettings.user
+_ReSharper*/
+
+# Backup files, temp files
+~$*
+*~
+
